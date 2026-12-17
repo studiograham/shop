@@ -69,7 +69,8 @@ layout: default
   {% else %}
   <div class="soon">
     <p class="soon-big">Opening soon</p>
-    <p>Murphy is getting the first batch ready. Check back soon for fidget toys, dragons and more.</p>
+    <p>Murphy is getting the first batch ready. Check back soon for fidget toys, dragons and more.</p>{% if site.order_email != "" %}
+    <p class="soon-mail">Questions? Email <a href="mailto:{{ site.order_email }}">{{ site.order_email }}</a></p>{% endif %}
   </div>
   {% endif %}
 </section>
@@ -79,7 +80,7 @@ layout: default
     <h2 id="order-h">How to order</h2>
     <ol class="steps">
       <li><span class="n">1</span><h3>Pick something</h3><p>Choose an item and the colour you'd like.</p></li>
-      <li><span class="n">2</span><h3>Send a message</h3><p>{% if site.order_email != "" %}Press <strong>Order this</strong>, or email <a href="mailto:{{ site.order_email }}">{{ site.order_email }}</a>.{% else %}Ordering details will be here when the shop opens.{% endif %}</p></li>
+      <li><span class="n">2</span><h3>Send a message</h3><p>{% if site.order_email != "" %}{% if site.open %}Press <strong>Order this</strong>, or email{% else %}Email{% endif %} <a href="mailto:{{ site.order_email }}">{{ site.order_email }}</a>{% unless site.open %} with what you'd like{% endunless %}.{% else %}Ordering details will be here when the shop opens.{% endif %}</p></li>
       <li><span class="n">3</span><h3>We print it</h3><p>We'll reply to confirm the colour, the price and when it'll be ready.</p></li>
       <li><span class="n">4</span><h3>Pick it up</h3><p>Collect it in person and pay then.</p></li>
     </ol>

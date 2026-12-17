@@ -12,7 +12,7 @@ open: false
 
 # How people order. Leave blank until you're ready; the Order buttons use it.
 # For example: orders@studiograham.net
-order_email: ""
+order_email: "murphy@studiograham.net"
 
 markdown: kramdown
 exclude:
