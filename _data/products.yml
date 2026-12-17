@@ -1,0 +1,34 @@
+# Murphy's shop items, one block per item. The shop lists them in this order.
+#
+# name:        what it's called
+# price:       in Australian dollars, number only (12 means $12)
+# status:      available, made-to-order or sold-out
+# photo:       a file in assets/photos (optional; without one the card shows coloured layers)
+# colour:      the card's accent colour if there's no photo (any hex colour)
+# colours:     colours you can order it in
+# description: one or two short sentences
+# sample:      true for placeholder items. Delete these once the real items are in.
+
+- name: Articulated dragon
+  price: 15
+  status: made-to-order
+  colour: "#9b8cff"
+  colours: [Purple, Teal, Silk rainbow]
+  description: A bendy dragon that wiggles and poses. Printed in one piece, no assembly.
+  sample: true
+
+- name: Fidget slider
+  price: 6
+  status: available
+  colour: "#19b3a6"
+  colours: [Teal, Pink, Glow in the dark]
+  description: A pocket-sized fidget toy that clicks back and forth.
+  sample: true
+
+- name: Fidget spinner
+  price: 8
+  status: sold-out
+  colour: "#ff7aa8"
+  colours: [Pink, Yellow]
+  description: Smooth spinning, made for fidgety hands.
+  sample: true

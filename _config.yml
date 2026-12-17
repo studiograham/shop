@@ -1,0 +1,20 @@
+title: Little Layers by Murphy
+description: >-
+  3D printed fidget toys, dragons and other little things, printed at home
+  by Murphy and her dad on three printers called Trevor, Bob and Manny.
+url: "https://shop.studiograham.net"
+baseurl: ""
+lang: en-AU
+timezone: Australia/Melbourne
+
+# The shop shows "Opening soon" until this is true.
+open: false
+
+# How people order. Leave blank until you're ready; the Order buttons use it.
+# For example: orders@studiograham.net
+order_email: ""
+
+markdown: kramdown
+exclude:
+  - README.md
+  - _config_preview.yml
