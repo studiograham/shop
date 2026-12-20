@@ -1,0 +1,51 @@
+---
+layout: default
+title: Goofy Eye Series
+---
+<header class="hero hero-slim">
+  <nav class="top wrap" aria-label="Main">
+    <a class="mark" href="{{ '/' | relative_url }}" aria-label="Little Layers by Murphy, home">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect x="6" y="28" width="28" height="6" rx="3" fill="#ff7aa8"/><rect x="9" y="21" width="22" height="6" rx="3" fill="#ffc93c"/><rect x="12" y="14" width="16" height="6" rx="3" fill="#19b3a6"/><rect x="15" y="7" width="10" height="6" rx="3" fill="#9b8cff"/></svg>
+      <span>Little Layers</span>
+    </a>
+    <div class="links">
+      <a href="{{ '/#shop' | relative_url }}">Shop</a>
+      <a href="{{ '/goofy-eyes/' | relative_url }}" aria-current="page">Goofy Eyes</a>
+      <a href="{{ '/#order' | relative_url }}">How to order</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+    </div>
+  </nav>
+  <div class="wrap gallery-head">
+    <h1><span class="h1-main h1-page">Goofy Eye Series</span></h1>
+    <p class="lede">Big round eyes, slightly startled faces. Every character in the series gets the same goofy look, and they're printed right here in the garage.</p>
+  </div>
+</header>
+
+<main id="main">
+<section class="shop wrap" aria-label="The Goofy Eye Series">
+  <p class="colours-note">Some models can be printed in different colours on request. Just ask when you order.</p>
+  {% assign models = site.data.goofy_eyes %}
+  {% if models and models.size > 0 %}
+  <ul class="grid">
+    {% for m in models %}
+    <li class="item">
+      <img class="pic pic-wide" width="1200" height="900" src="{{ m.photo | relative_url }}" alt="{{ m.alt | default: m.name }}" loading="lazy">
+      <div class="item-body">
+        <h3>{{ m.name }}</h3>
+        <p class="desc">{{ m.description }}</p>
+        {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="soon"><p class="soon-big">Coming soon</p><p>The first Goofy Eyes are on their way.</p></div>
+  {% endif %}
+  <p class="credit">The Goofy Eye Series models are designed by AGo3D and printed under licence.</p>
+</section>
+</main>
+
+<footer class="foot wrap">
+  <p>&copy; {{ site.time | date: "%Y" }} Little Layers by Murphy</p>
+  <p><a href="https://print.studiograham.net/">Print Lab</a> · <a href="https://www.studiograham.net/">studiograham.net</a></p>
+</footer>

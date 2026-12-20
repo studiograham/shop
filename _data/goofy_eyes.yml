@@ -1,0 +1,230 @@
+# The Goofy Eye Series gallery, one block per model, in the order they appear.
+# Models by AGo3D, printed under licence.
+#
+# name:        what it's called
+# photo:       a file in assets/photos/goofy-eyes/
+# alt:         a short description of the photo for screen readers
+# description: one or two short sentences
+# price:       in Australian dollars, number only (12 means $12). Leave out to show no price.
+
+- name: Axolotl
+  photo: /assets/photos/goofy-eyes/axolotl.jpg
+  alt: A pink axolotl with red frilly gills, printed in multi-colour PLA
+  description: "A pink axolotl, permanently surprised by absolutely everything."
+  price: 15
+
+- name: Blobfish
+  photo: /assets/photos/goofy-eyes/blobfish.jpg
+  alt: A pink blobfish with a droopy nose and pouty lips, printed in multi-colour PLA
+  description: "A blobfish, having the worst day of its life."
+  price: 12
+
+- name: Capybara
+  photo: /assets/photos/goofy-eyes/capybara.jpg
+  alt: A round orange capybara, printed in multi-colour PLA
+  description: "A capybara, the world's most relaxed animal. Nothing bothers it."
+  price: 15
+
+- name: Cat
+  photo: /assets/photos/goofy-eyes/cat.jpg
+  alt: A grey cat with a tiny pink nose, printed in multi-colour PLA
+  description: "A grey cat, staring at you like you're late with dinner."
+  price: 15
+
+- name: Christmas bauble
+  photo: /assets/photos/goofy-eyes/christmas-bauble.jpg
+  alt: A red Christmas bauble with eyes, little feet and a white hanging loop, printed in multi-colour PLA
+  description: "A Christmas bauble that grew legs and wandered off the tree."
+  price: 12
+
+- name: Cow
+  photo: /assets/photos/goofy-eyes/cow.jpg
+  alt: A black and white cow with a pink snout, printed in multi-colour PLA
+  description: "A cow, wondering where all the grass went."
+  price: 15
+
+- name: Crab
+  photo: /assets/photos/goofy-eyes/crab.jpg
+  alt: A red crab with raised claws, printed in multi-colour PLA
+  description: "A red crab, claws up and ready to argue."
+  price: 15
+
+- name: Duck
+  photo: /assets/photos/goofy-eyes/duck.jpg
+  alt: A yellow duck with an orange beak and feet, printed in multi-colour PLA
+  description: "A yellow duck that just remembered it left the oven on."
+  price: 12
+
+- name: Elephant
+  photo: /assets/photos/goofy-eyes/elephant.jpg
+  alt: A grey elephant with big pink-lined ears, printed in multi-colour PLA
+  description: "An elephant that definitely saw you eat the last biscuit."
+  price: 15
+
+- name: Flamingo
+  photo: /assets/photos/goofy-eyes/flamingo.jpg
+  alt: A hot pink flamingo with a black-tipped beak, printed in multi-colour PLA
+  description: "A flamingo, finally taking a load off."
+  price: 15
+
+- name: Fox
+  photo: /assets/photos/goofy-eyes/fox.jpg
+  alt: A orange fox with a white-tipped tail, printed in multi-colour PLA
+  description: "An orange fox, pretending it didn't take your sock."
+  price: 15
+
+- name: Giraffe
+  photo: /assets/photos/goofy-eyes/giraffe.jpg
+  alt: A yellow giraffe with brown spots, printed in multi-colour PLA
+  description: "A giraffe, keeping an eye on things from up there."
+  price: 15
+
+- name: Goat
+  photo: /assets/photos/goofy-eyes/goat.jpg
+  alt: A white goat with curly horns, printed in multi-colour PLA
+  description: "A goat, already eyeing off your homework."
+  price: 15
+
+- name: Goose
+  photo: /assets/photos/goofy-eyes/goose.jpg
+  alt: A white goose with an orange beak and feet, printed in multi-colour PLA
+  description: "A goose, looking far too innocent. Don't trust it."
+  price: 15
+
+- name: Highland cow
+  photo: /assets/photos/goofy-eyes/highland-cow.jpg
+  alt: A shaggy brown highland cow with white horns, printed in multi-colour PLA
+  description: "A shaggy highland cow, in desperate need of a haircut."
+  price: 20
+
+- name: Horse
+  photo: /assets/photos/goofy-eyes/horse.jpg
+  alt: A cream horse with a brown mane and hooves, printed in multi-colour PLA
+  description: "A pony that just heard someone say \"carrot\"."
+  price: 15
+
+- name: Koala
+  photo: /assets/photos/goofy-eyes/koala.jpg
+  alt: A grey koala with fluffy ears and a big black nose, printed in multi-colour PLA
+  description: "A koala, rudely woken from its 20-hour nap."
+  price: 15
+
+- name: Llama
+  photo: /assets/photos/goofy-eyes/llama.jpg
+  alt: A fluffy cream llama, printed in multi-colour PLA
+  description: "A fluffy llama, judging you quietly."
+  price: 20
+
+- name: Monkey
+  photo: /assets/photos/goofy-eyes/monkey.jpg
+  alt: A brown monkey with a curly tail, printed in multi-colour PLA
+  description: "A monkey, plotting something. Probably involving bananas."
+  price: 15
+
+- name: Mouse
+  photo: /assets/photos/goofy-eyes/mouse.jpg
+  alt: A grey mouse with big pink ears, printed in multi-colour PLA
+  description: "A mouse that just spotted the cat."
+  price: 15
+
+- name: Owl
+  photo: /assets/photos/goofy-eyes/owl.jpg
+  alt: A brown owl with an orange beak and feet, printed in multi-colour PLA
+  description: "An owl, wide awake when everyone else is asleep."
+  price: 15
+
+- name: Panda
+  photo: /assets/photos/goofy-eyes/panda.jpg
+  alt: A black and white panda, printed in multi-colour PLA
+  description: "A panda, thinking very hard about bamboo."
+  price: 15
+
+- name: Penguin
+  photo: /assets/photos/goofy-eyes/penguin.jpg
+  alt: A black and white penguin with orange beak and feet, printed in multi-colour PLA
+  description: "A penguin, dressed for a party nobody told it about."
+  price: 12
+
+- name: Pig
+  photo: /assets/photos/goofy-eyes/pig.jpg
+  alt: A pink pig with a curly tail, printed in multi-colour PLA
+  description: "A pink pig, waiting patiently for snacks."
+  price: 15
+
+- name: Pufferfish
+  photo: /assets/photos/goofy-eyes/pufferfish.jpg
+  alt: A orange pufferfish with a spiky cream belly, printed in multi-colour PLA
+  description: "A pufferfish, holding its breath for dramatic effect."
+  price: 15
+
+- name: Pumpkins
+  photo: /assets/photos/goofy-eyes/pumpkins.jpg
+  alt: A three orange pumpkins with eyes and green stalks, printed in multi-colour PLA
+  description: "Three Halloween pumpkins, each one spookier than the last. Not very spooky."
+  price: 20
+
+- name: Rabbit
+  photo: /assets/photos/goofy-eyes/rabbit.jpg
+  alt: A cream rabbit with long ears and a pink nose, printed in multi-colour PLA
+  description: "A rabbit, all ears and no clue."
+  price: 15
+
+- name: Racoon
+  photo: /assets/photos/goofy-eyes/racoon.jpg
+  alt: A grey racoon with a striped tail and black mask, printed in multi-colour PLA
+  description: "A racoon, caught red-handed in the bin."
+  price: 20
+
+- name: Rhino
+  photo: /assets/photos/goofy-eyes/rhino.jpg
+  alt: A grey rhino with a white horn, printed in multi-colour PLA
+  description: "A rhino, charging headfirst into the weekend."
+  price: 15
+
+- name: Shark
+  photo: /assets/photos/goofy-eyes/shark.jpg
+  alt: A grey shark with a toothy grin, printed in multi-colour PLA
+  description: "A grinning shark. Totally friendly. Probably."
+  price: 12
+
+- name: Sheep
+  photo: /assets/photos/goofy-eyes/sheep.jpg
+  alt: A woolly white sheep with a black face, printed in multi-colour PLA
+  description: "A woolly sheep, counting people so it can fall asleep."
+  price: 15
+
+- name: Snail
+  photo: /assets/photos/goofy-eyes/snail.jpg
+  alt: A cream snail with a brown spiral shell and eyes on stalks, printed in multi-colour PLA
+  description: "A snail, going absolutely nowhere in a hurry."
+  price: 15
+
+- name: Spider
+  photo: /assets/photos/goofy-eyes/spider.jpg
+  alt: A black spider with eight legs, printed in multi-colour PLA
+  description: "A spider that's far more scared of you than you are of it."
+  price: 15
+
+- name: Squirrel
+  photo: /assets/photos/goofy-eyes/squirrel.jpg
+  alt: A brown squirrel with buck teeth and a bushy tail, printed in multi-colour PLA
+  description: "A squirrel that has forgotten where it hid every single nut."
+  price: 15
+
+- name: Triceratops
+  photo: /assets/photos/goofy-eyes/triceratops.jpg
+  alt: A blue triceratops with yellow horns and spikes, printed in multi-colour PLA
+  description: "A triceratops, 66 million years late and still confused."
+  price: 15
+
+- name: Turtle
+  photo: /assets/photos/goofy-eyes/turtle.jpg
+  alt: A green turtle with a brown shell, printed in multi-colour PLA
+  description: "A turtle, peeking out to check the coast is clear."
+  price: 15
+
+- name: Worm
+  photo: /assets/photos/goofy-eyes/worm.jpg
+  alt: A long pink worm, printed in multi-colour PLA
+  description: "A worm, wiggling its way into your heart."
+  price: 15

@@ -114,3 +114,13 @@ section h2 { font-size: clamp(34px, 5vw, 48px); margin-bottom: 26px; }
   .order { border-radius: 32px; margin: 30px 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* Goofy Eye Series gallery */
+.hero-slim { padding-bottom: 50px; }
+.gallery-head { padding-top: 20px; }
+.h1-page { font-size: clamp(44px, 7vw, 84px); }
+.links a[aria-current="page"] { background: #fff; }
+.credit { margin: 30px 0 0; color: var(--muted); font-size: 15px; text-align: center; }
+.pic-wide { aspect-ratio: 4 / 3; }
+.colours-note { margin: 0 auto 30px; max-width: 60ch; text-align: center; font-weight: 700; font-size: 18px; background: #fff; border: 3px dashed var(--teal); border-radius: var(--round); padding: 16px 22px; }
+.item .price { margin-top: auto; padding-top: 4px; }
