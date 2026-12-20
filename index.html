@@ -20,7 +20,7 @@ layout: default
       <h1><span class="h1-main">Little Layers</span><span class="h1-by">by Murphy</span></h1>
       <p class="lede">3D printed fidget toys, dragons and other little things, printed at home one layer at a time.</p>
       <p class="hero-cta">
-        <a class="btn" href="#shop">{% if site.open %}See what's in the shop{% else %}Opening soon{% endif %}</a>
+        <a class="btn" href="{% if site.open %}#shop{% else %}{{ '/goofy-eyes/' | relative_url }}{% endif %}">{% if site.open %}See what's in the shop{% else %}Meet the Goofy Eyes{% endif %}</a>
       </p>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -69,8 +69,9 @@ layout: default
   </ul>
   {% else %}
   <div class="soon">
-    <p class="soon-big">Opening soon</p>
-    <p>Murphy is getting the first batch ready. Check back soon for fidget toys, dragons and more.</p>{% if site.order_email != "" %}
+    <p class="soon-big">Meet the Goofy Eyes</p>
+    <p>37 little characters with eyes far too big for their faces. They look surprised, worried or deeply suspicious, and none of them will tell you why. The eyes really move, so they can keep watching you from the shelf.</p>
+    <p class="soon-cta"><a class="btn" href="{{ '/goofy-eyes/' | relative_url }}">See the whole gang</a></p>{% if site.order_email != "" %}
     <p class="soon-mail">Questions? Email <a href="mailto:{{ site.order_email }}">{{ site.order_email }}</a></p>{% endif %}
   </div>
   {% endif %}

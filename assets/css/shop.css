@@ -124,3 +124,4 @@ section h2 { font-size: clamp(34px, 5vw, 48px); margin-bottom: 26px; }
 .pic-wide { aspect-ratio: 4 / 3; }
 .colours-note { margin: 0 auto 30px; max-width: 60ch; text-align: center; font-weight: 700; font-size: 18px; background: #fff; border: 3px dashed var(--teal); border-radius: var(--round); padding: 16px 22px; }
 .item .price { margin-top: auto; padding-top: 4px; }
+.soon-cta { margin-top: 22px !important; }
