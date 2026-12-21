@@ -1,4 +1,4 @@
-# Flexi prints on the /flexi/ page, same fields as goofy_eyes.yml (name, photo, alt, description, price).
+# Flexi prints in the Flexi section of /goofy-eyes/, same fields as goofy_eyes.yml (name, photo, alt, description, price).
 
 - name: Flexi Dragon
   photo: /assets/photos/flexi/dragon.jpg
