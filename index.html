@@ -21,7 +21,7 @@ layout: default
       <h1><span class="h1-main">Little Layers</span><span class="h1-by">by Murphy</span></h1>
       <p class="lede">3D printed fidget toys, dragons and other little things, printed at home one layer at a time.</p>
       <p class="hero-cta">
-        <a class="btn" href="{% if site.open %}#shop{% else %}{{ '/goofy-eyes/' | relative_url }}{% endif %}">{% if site.open %}See what's in the shop{% else %}Meet the Goofy Eyes{% endif %}</a>
+        <a class="btn" href="{% if site.open %}#shop{% else %}{{ '/goofy-eyes/' | relative_url }}{% endif %}">{% if site.open %}See what's in the shop{% else %}See the collection{% endif %}</a>
       </p>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -70,9 +70,10 @@ layout: default
   </ul>
   {% else %}
   <div class="soon">
-    <p class="soon-big">Meet the Goofy Eyes</p>
-    <p>37 little characters with eyes far too big for their faces. They look surprised, worried or deeply suspicious, and none of them will tell you why. The eyes really move, so they can keep watching you from the shelf.</p>
-    <p class="soon-cta"><a class="btn" href="{{ '/goofy-eyes/' | relative_url }}">See the whole gang</a></p>{% if site.order_email != "" %}
+    <p class="soon-big">Meet the gang</p>
+    <p><strong>The Goofy Eyes:</strong> 37 little characters with eyes far too big for their faces. They look surprised, worried or deeply suspicious, and none of them will tell you why.</p>
+    <p><strong>The Flexi friends:</strong> bendy critters that wiggle, curl and flop. Mostly they just flop.</p>
+    <p class="soon-cta"><a class="btn" href="{{ '/goofy-eyes/#goofy-eyes' | relative_url }}">Goofy Eyes</a> <a class="btn" href="{{ '/goofy-eyes/#flexi' | relative_url }}">Flexi friends</a></p>{% if site.order_email != "" %}
     <p class="soon-mail">Questions? Email <a href="mailto:{{ site.order_email }}">{{ site.order_email }}</a></p>{% endif %}
   </div>
   {% endif %}
