@@ -1,0 +1,11 @@
+# Flexi prints on the /flexi/ page, same fields as goofy_eyes.yml (name, photo, alt, description, price).
+
+- name: Flexi Dragon
+  photo: /assets/photos/flexi/dragon.jpg
+  alt: A long jointed dragon curled up in a ring, printed in sparkly Galaxy Blue PLA
+  description: "A bendy dragon in Galaxy Blue. Wiggles, curls up and guards your desk."
+
+- name: Flexi Octopus
+  photo: /assets/photos/flexi/octopus.jpg
+  alt: A smiling octopus with wiggly jointed tentacles, printed in green and blue silk PLA
+  description: "A smiling octopus with eight wiggly legs and zero worries."
