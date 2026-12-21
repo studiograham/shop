@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Goofy Eye Series
+title: The collection
 ---
 <header class="hero hero-slim">
   <nav class="top wrap" aria-label="Main">
@@ -10,20 +10,23 @@ title: Goofy Eye Series
     </a>
     <div class="links">
       <a href="{{ '/#shop' | relative_url }}">Shop</a>
-      <a href="{{ '/goofy-eyes/' | relative_url }}" aria-current="page">Goofy Eyes</a>
-      <a href="{{ '/flexi/' | relative_url }}">Flexi</a>
+      <a href="#goofy-eyes">Goofy Eyes</a>
+      <a href="#flexi">Flexi</a>
       <a href="{{ '/#order' | relative_url }}">How to order</a>
       <a href="{{ '/#about' | relative_url }}">About</a>
     </div>
   </nav>
   <div class="wrap gallery-head">
-    <h1><span class="h1-main h1-page">Goofy Eye Series</span></h1>
-    <p class="lede">Big round eyes, slightly startled faces. Every character in the series gets the same goofy look, and they're printed right here in the garage.</p>
+    <h1><span class="h1-main h1-page">The collection</span></h1>
+    <p class="lede">Everything Murphy prints, in two gangs: the goofy ones and the bendy ones.</p>
+    <p class="jump"><a class="btn" href="#goofy-eyes">Goofy Eyes</a> <a class="btn" href="#flexi">Flexi friends</a></p>
   </div>
 </header>
 
 <main id="main">
-<section class="shop wrap" aria-label="The Goofy Eye Series">
+<section id="goofy-eyes" class="shop wrap" aria-labelledby="ge-h">
+  <h2 id="ge-h">Goofy Eye Series</h2>
+  <p class="sec-lede">Big round eyes, slightly startled faces. Every character gets the same goofy look, and the eyes really move.</p>
   <p class="colours-note">Some models can be printed in different colours on request. Just ask when you order.</p>
   {% assign models = site.data.goofy_eyes %}
   {% if models and models.size > 0 %}
@@ -39,10 +42,30 @@ title: Goofy Eye Series
     </li>
     {% endfor %}
   </ul>
-  {% else %}
-  <div class="soon"><p class="soon-big">Coming soon</p><p>The first Goofy Eyes are on their way.</p></div>
   {% endif %}
   <p class="credit">The Goofy Eye Series models are designed by AGo3D and printed under licence.</p>
+</section>
+
+<section id="flexi" class="shop wrap" aria-labelledby="fx-h">
+  <h2 id="fx-h">Flexi friends</h2>
+  <p class="sec-lede">Not goofy, just very bendy. Jointed critters that wiggle, curl and flop, printed in one piece with no assembly needed.</p>
+  {% assign models = site.data.flexi %}
+  {% if models and models.size > 0 %}
+  <ul class="grid">
+    {% for m in models %}
+    <li class="item">
+      <img class="pic pic-wide" width="1200" height="900" src="{{ m.photo | relative_url }}" alt="{{ m.alt | default: m.name }}" loading="lazy">
+      <div class="item-body">
+        <h3>{{ m.name }}</h3>
+        <p class="desc">{{ m.description }}</p>
+        {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="soon"><p class="soon-big">Coming soon</p></div>
+  {% endif %}
 </section>
 </main>
 
