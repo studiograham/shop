@@ -3,10 +3,7 @@ layout: default
 ---
 <header class="hero">
   <nav class="top wrap" aria-label="Main">
-    <a class="mark" href="{{ '/' | relative_url }}" aria-label="Little Layers by Murphy, home">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect x="6" y="28" width="28" height="6" rx="3" fill="#ff7aa8"/><rect x="9" y="21" width="22" height="6" rx="3" fill="#ffc93c"/><rect x="12" y="14" width="16" height="6" rx="3" fill="#19b3a6"/><rect x="15" y="7" width="10" height="6" rx="3" fill="#9b8cff"/></svg>
-      <span>Little Layers</span>
-    </a>
+    <a class="mark" href="{{ '/' | relative_url }}" aria-label="Little Layers by Murphy, home"><img src="{{ '/assets/little-layers-horizontal.svg' | relative_url }}" alt="" width="272" height="64"></a>
     <div class="links">
       <a href="#shop">Shop</a>
       <a href="{{ '/goofy-eyes/#goofy-eyes' | relative_url }}">Goofy Eyes</a>
@@ -93,10 +90,13 @@ layout: default
 </section>
 
 <section id="about" class="about wrap" aria-labelledby="about-h">
-  <div class="about-card">
+  <div class="about-card about-logo">
+    <img src="{{ '/assets/little-layers-badge-sticker.svg' | relative_url }}" alt="" width="210" height="210">
+    <div>
     <h2 id="about-h">About Little Layers</h2>
     <p>Little Layers is Murphy's shop. Everything is printed at home in our garage on three Bambu Lab printers called Trevor, Bob and Manny. Murphy named the first one.</p>
     <p>Want to see how it all started? Her dad writes about it on the <a href="https://print.studiograham.net/">Print Lab blog</a>.</p>
+    </div>
   </div>
 </section>
 
