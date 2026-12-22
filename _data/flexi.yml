@@ -11,3 +11,9 @@
   alt: A smiling octopus with wiggly jointed tentacles, printed in green and blue silk PLA
   description: "A smiling octopus in green and blue silk, with eight wiggly legs and zero worries."
   price: 5
+
+- name: Flexi Panda
+  photo: /assets/photos/flexi/panda.jpg
+  alt: A black and white jointed panda lying on its tummy
+  description: "A bendy panda, flopped on its tummy. Busy doing nothing, as usual."
+  price: 6
