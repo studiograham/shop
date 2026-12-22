@@ -13,6 +13,9 @@
   photo: /assets/photos/flexi/octopus.jpg
   alt: A smiling octopus with wiggly jointed tentacles, printed in green and blue silk PLA
   description: "A smiling octopus in green and blue silk, with eight wiggly legs and zero worries."
+  credit: Design by Timmy_1293
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
   price: 5
 
 - name: Flexi Panda
