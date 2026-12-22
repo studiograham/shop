@@ -1,0 +1,24 @@
+{%- assign m = include.m -%}
+{%- assign pics = m.photos | default: nil -%}
+{%- if pics == nil -%}{%- assign pics = m.photo | split: "|||" -%}{%- endif -%}
+<li class="item">
+  <div class="media{% if m.video %} has-video{% endif %}">
+    {%- for ph in pics %}
+    <img class="pic pic-wide{% if forloop.first %} on{% endif %}" width="1200" height="900" src="{{ ph | relative_url }}" alt="{{ m.alt | default: m.name }}{% unless forloop.first %} (photo {{ forloop.index }}){% endunless %}" loading="lazy">
+    {%- endfor %}
+    {%- if m.video %}
+    <video class="vid" src="{{ m.video | relative_url }}" muted loop playsinline preload="none" aria-label="{{ m.name }} in action"></video>
+    <button class="play" type="button" aria-label="Play a short clip of the {{ m.name }}"><span aria-hidden="true">▶</span> See it move</button>
+    {%- endif %}
+    {%- if pics.size > 1 %}
+    <div class="dots" role="group" aria-label="{{ m.name }} photos">
+      {%- for ph in pics %}<button type="button" aria-label="Photo {{ forloop.index }}"{% if forloop.first %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}></button>{% endfor %}
+    </div>
+    {%- endif %}
+  </div>
+  <div class="item-body">
+    <h3>{{ m.name }}</h3>
+    <p class="desc">{{ m.description }}</p>
+    {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
+  </div>
+</li>

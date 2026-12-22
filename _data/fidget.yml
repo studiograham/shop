@@ -1,0 +1,12 @@
+# Fidget toys in the Fidget section of /goofy-eyes/.
+# Same fields as goofy_eyes.yml, plus:
+# photos: a list of photos instead of one photo (the first shows first; dots switch between them)
+# video:  a short muted clip in assets/video/ that plays when the main photo is hovered or tapped
+
+- name: Spiral Cone
+  photos:
+    - /assets/photos/fidget/spiral-cone.jpg
+    - /assets/photos/fidget/spiral-cone-pair.jpg
+  video: /assets/video/spiral-cone.mp4
+  alt: A twisted spiral cone printed in red and gold silk PLA
+  description: "Two spirals that screw through each other. Weirdly satisfying, impossible to put down."
