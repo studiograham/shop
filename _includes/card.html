@@ -19,6 +19,7 @@
   <div class="item-body">
     <h3>{{ m.name }}</h3>
     <p class="desc">{{ m.description }}</p>
+    {% if m.credit %}<p class="lic">{{ m.credit }}{% if m.licence %}, <a href="{{ m.licence_url }}" rel="license noopener" target="_blank">{{ m.licence }}</a>{% endif %}</p>{% endif %}
     {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
   </div>
 </li>

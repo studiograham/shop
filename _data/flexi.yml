@@ -4,6 +4,9 @@
   photo: /assets/photos/flexi/dragon.jpg
   alt: A long jointed dragon curled up in a ring, printed in sparkly Galaxy Blue PLA
   description: "A bendy dragon in Galaxy Blue. Wiggles, curls up and guards your desk."
+  credit: Design by Static_3D
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
   price: 12
 
 - name: Flexi Octopus
