@@ -164,4 +164,4 @@ section h2 { font-size: clamp(34px, 5vw, 48px); margin-bottom: 26px; }
 .colours-note::before { content: ""; position: absolute; inset: 0; z-index: -2;
   background: repeating-linear-gradient(135deg, var(--pink) 0 22px, var(--lilac) 22px 44px, var(--teal) 44px 66px, var(--sun) 66px 88px); }
 .colours-note::after { content: ""; position: absolute; inset: 0; z-index: -1;
-  background: radial-gradient(ellipse 70% 90% at 50% 50%, rgba(255,255,255,.94) 0%, rgba(255,255,255,.88) 55%, rgba(255,255,255,.55) 100%); }
+  background: radial-gradient(ellipse 70% 90% at 50% 50%, rgba(255,255,255,.72) 0%, rgba(255,255,255,.6) 55%, rgba(255,255,255,.15) 100%); }
