@@ -9,14 +9,15 @@ title: The collection
       <a href="{{ '/#shop' | relative_url }}">Shop</a>
       <a href="#goofy-eyes">Goofy Eyes</a>
       <a href="#flexi">Flexi</a>
+      <a href="#fidget">Fidget toys</a>
       <a href="{{ '/#order' | relative_url }}">How to order</a>
       <a href="{{ '/#about' | relative_url }}">About</a>
     </div>
   </nav>
   <div class="wrap gallery-head">
     <h1><span class="h1-main h1-page">The collection</span></h1>
-    <p class="lede">Everything Murphy prints, in two gangs: the goofy ones and the bendy ones.</p>
-    <p class="jump"><a class="btn" href="#goofy-eyes">Goofy Eyes</a> <a class="btn" href="#flexi">Flexi friends</a></p>
+    <p class="lede">Everything Murphy prints, in three gangs: the goofy ones, the bendy ones and the fidgety ones.</p>
+    <p class="jump"><a class="btn" href="#goofy-eyes">Goofy Eyes</a> <a class="btn" href="#flexi">Flexi friends</a> <a class="btn" href="#fidget">Fidget toys</a></p>
   </div>
 </header>
 
@@ -28,16 +29,7 @@ title: The collection
   {% assign models = site.data.goofy_eyes %}
   {% if models and models.size > 0 %}
   <ul class="grid">
-    {% for m in models %}
-    <li class="item">
-      <img class="pic pic-wide" width="1200" height="900" src="{{ m.photo | relative_url }}" alt="{{ m.alt | default: m.name }}" loading="lazy">
-      <div class="item-body">
-        <h3>{{ m.name }}</h3>
-        <p class="desc">{{ m.description }}</p>
-        {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
-      </div>
-    </li>
-    {% endfor %}
+    {% for m in models %}{% include card.html m=m %}{% endfor %}
   </ul>
   {% endif %}
   <p class="credit">The Goofy Eye Series models are designed by AGo3D and printed under licence.</p>
@@ -49,20 +41,19 @@ title: The collection
   {% assign models = site.data.flexi %}
   {% if models and models.size > 0 %}
   <ul class="grid">
-    {% for m in models %}
-    <li class="item">
-      <img class="pic pic-wide" width="1200" height="900" src="{{ m.photo | relative_url }}" alt="{{ m.alt | default: m.name }}" loading="lazy">
-      <div class="item-body">
-        <h3>{{ m.name }}</h3>
-        <p class="desc">{{ m.description }}</p>
-        {% if m.price %}<p class="price">${{ m.price }}</p>{% endif %}
-      </div>
-    </li>
-    {% endfor %}
+    {% for m in models %}{% include card.html m=m %}{% endfor %}
   </ul>
   {% else %}
   <div class="soon"><p class="soon-big">Coming soon</p></div>
   {% endif %}
+</section>
+
+<section id="fidget" class="shop wrap" aria-labelledby="fd-h">
+  <h2 id="fd-h">Fidget toys</h2>
+  <p class="sec-lede">For hands that can't sit still. Tap or hover over a photo to see it move.</p>
+  <ul class="grid">
+    {% for m in site.data.fidget %}{% include card.html m=m %}{% endfor %}
+  </ul>
 </section>
 </main>
 
@@ -70,3 +61,4 @@ title: The collection
   <p>&copy; {{ site.time | date: "%Y" }} Little Layers by Murphy</p>
   <p><a href="https://print.studiograham.net/">Print Lab</a> · <a href="https://www.studiograham.net/">studiograham.net</a></p>
 </footer>
+<script src="{{ '/assets/js/cards.js' | relative_url }}" defer></script>
