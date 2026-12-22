@@ -10,14 +10,15 @@ title: The collection
       <a href="#goofy-eyes">Goofy Eyes</a>
       <a href="#flexi">Flexi</a>
       <a href="#fidget">Fidget toys</a>
+      <a href="#display">Display</a>
       <a href="{{ '/#order' | relative_url }}">How to order</a>
       <a href="{{ '/#about' | relative_url }}">About</a>
     </div>
   </nav>
   <div class="wrap gallery-head">
     <h1><span class="h1-main h1-page">The collection</span></h1>
-    <p class="lede">Everything Murphy prints, in three gangs: the goofy ones, the bendy ones and the fidgety ones.</p>
-    <p class="jump"><a class="btn" href="#goofy-eyes">Goofy Eyes</a> <a class="btn" href="#flexi">Flexi friends</a> <a class="btn" href="#fidget">Fidget toys</a></p>
+    <p class="lede">Everything Murphy prints, in four gangs: the goofy ones, the bendy ones, the fidgety ones and the ones with big teeth.</p>
+    <p class="jump"><a class="btn" href="#goofy-eyes">Goofy Eyes</a> <a class="btn" href="#flexi">Flexi friends</a> <a class="btn" href="#fidget">Fidget toys</a> <a class="btn" href="#display">Display pieces</a></p>
   </div>
 </header>
 
@@ -55,6 +56,14 @@ title: The collection
     {% for m in site.data.fidget %}{% include card.html m=m %}{% endfor %}
   </ul>
   <p class="credit">Flexi and fidget designs are by independent makers, shared under Creative Commons or with permission to sell prints. Each card credits its designer.</p>
+</section>
+
+<section id="display" class="shop wrap" aria-labelledby="dp-h">
+  <h2 id="dp-h">Display pieces</h2>
+  <p class="sec-lede">Bigger prints for shelves, desks and anyone who needs a conversation starter.</p>
+  <ul class="grid">
+    {% for m in site.data.display %}{% include card.html m=m %}{% endfor %}
+  </ul>
 </section>
 </main>
 
