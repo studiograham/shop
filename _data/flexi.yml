@@ -14,6 +14,12 @@
 
 - name: Flexi Panda
   photo: /assets/photos/flexi/panda.jpg
-  alt: A black and white jointed panda lying on its tummy
-  description: "A bendy panda, flopped on its tummy. Busy doing nothing, as usual."
+  alt: A black and white jointed panda keychain lying on its tummy
+  description: "A bendy panda keychain. Goes everywhere with you, mostly lying down."
   price: 6
+
+- name: Tiny Flexi Dragon
+  photo: /assets/photos/flexi/tiny-dragon.jpg
+  alt: A tiny jointed dragon in green with orange spikes
+  description: "A pocket-sized dragon in green and orange. Small, fierce, and fits in a lunchbox."
+  price: 2
