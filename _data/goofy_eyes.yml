@@ -151,6 +151,12 @@
   description: "A pink pig, waiting patiently for snacks."
   price: 15
 
+- name: Platypus
+  photo: /assets/photos/goofy-eyes/platypus.jpg
+  alt: A brown platypus with a grey bill, tail and feet and a cream belly, printed in multi-colour PLA
+  description: A platypus, made entirely from nature's spare parts.
+  price: 15
+
 - name: Pufferfish
   photo: /assets/photos/goofy-eyes/pufferfish.jpg
   alt: A orange pufferfish with a spiky cream belly, printed in multi-colour PLA
