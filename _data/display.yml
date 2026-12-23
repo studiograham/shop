@@ -7,6 +7,12 @@
   credit: Printed under licence from The Hairy Geek
   price: 30
 
+- name: Protoceratops skull
+  photo: /assets/photos/display/protoceratops-skull.jpg
+  alt: A Protoceratops skull with a big frill, on a black stand, printed in red
+  description: "A Protoceratops skull in red, frill and beak included. Basically the proto-type for a Triceratops."
+  price: 25
+
 - name: Smilodon skull
   photo: /assets/photos/display/smilodon-skull.jpg
   alt: A sabre-toothed cat skull with long fangs, printed in blue and red silk PLA
