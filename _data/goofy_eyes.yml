@@ -103,6 +103,12 @@
   description: "A pony that just heard someone say \"carrot\"."
   price: 15
 
+- name: Jellyfish
+  photo: /assets/photos/goofy-eyes/jellyfish.jpg
+  alt: A pink and blue jellyfish with wiggly tentacles, printed in silk PLA
+  description: A jellyfish, drifting through life with no brain and zero regrets.
+  price: 15
+
 - name: Koala
   photo: /assets/photos/goofy-eyes/koala.jpg
   alt: A grey koala with fluffy ears and a big black nose, printed in multi-colour PLA
