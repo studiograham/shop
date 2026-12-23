@@ -9,15 +9,15 @@
 
 - name: Dilophosaurus skull
   photo: /assets/photos/display/dilophosaurus-skull.jpg
-  alt: A Dilophosaurus skull with two head crests, printed in black and purple
-  description: "A Dilophosaurus skull in black and purple, crests and all. Frill-ed to meet you."
+  alt: A Dilophosaurus skull with two head crests, printed in black and purple silk
+  description: "A Dilophosaurus skull in black and purple silk, crests and all. Frill-ed to meet you."
   credit: Printed under licence from The Hairy Geek
   price: 30
 
 - name: Protoceratops skull
   photo: /assets/photos/display/protoceratops-skull.jpg
-  alt: A Protoceratops skull with a big frill, on a black stand, printed in red
-  description: "A Protoceratops skull in red, frill and beak included. Basically the proto-type for a Triceratops."
+  alt: A Protoceratops skull with a big frill, on a black stand, printed in red silk
+  description: "A Protoceratops skull in red silk, frill and beak included. Basically the proto-type for a Triceratops."
   credit: Printed under licence from The Hairy Geek
   price: 25
 
