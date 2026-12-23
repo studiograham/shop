@@ -1,5 +1,12 @@
 # Display pieces in the Display section of /goofy-eyes/. Same fields as flexi.yml.
 
+- name: Ankylosaurus skull
+  photo: /assets/photos/display/ankylosaurus-skull.jpg
+  alt: An armoured Ankylosaurus skull on a black stand, printed in blue and red silk
+  description: "An Ankylosaurus skull in blue and red silk. Built like a tank, and every bit as hard-headed."
+  credit: Printed under licence from The Hairy Geek
+  price: 45
+
 - name: Dilophosaurus skull
   photo: /assets/photos/display/dilophosaurus-skull.jpg
   alt: A Dilophosaurus skull with two head crests, printed in black and purple
