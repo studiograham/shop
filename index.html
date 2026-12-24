@@ -24,20 +24,8 @@ layout: default
       </p>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 360 320" class="stackart">
-        <g class="nozzle">
-          <rect x="150" y="10" width="60" height="34" rx="8" fill="#2b2340"/>
-          <path d="M162 44 h36 l-10 22 h-16 z" fill="#2b2340"/>
-          <circle cx="180" cy="80" r="6" fill="#ff7aa8"/>
-        </g>
-        <rect x="150" y="104" width="60" height="26" rx="13" fill="#ff7aa8"/>
-        <rect x="122" y="134" width="116" height="26" rx="13" fill="#9b8cff"/>
-        <rect x="98" y="164" width="164" height="26" rx="13" fill="#19b3a6"/>
-        <rect x="76" y="194" width="208" height="26" rx="13" fill="#ffc93c"/>
-        <rect x="56" y="224" width="248" height="26" rx="13" fill="#ff7aa8"/>
-        <rect x="38" y="254" width="284" height="26" rx="13" fill="#9b8cff"/>
-        <rect x="20" y="288" width="320" height="14" rx="7" fill="#2b2340" opacity=".14"/>
-      </svg>
+      {% include hero-logos.html %}
+      <script src="{{ '/assets/js/hero-logo.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     </div>
   </div>
 </header>
