@@ -1,5 +1,12 @@
 # Display pieces in the Display section of /goofy-eyes/. Same fields as flexi.yml.
 
+- name: Allosaurus skull
+  photo: /assets/photos/display/allosaurus-skull.jpg
+  alt: An Allosaurus skull with open jaws on a black stand, printed in blue, black and purple silk
+  description: "An Allosaurus skull in blue, black and purple silk. Allo, allo, what have we here?"
+  credit: Printed under licence from The Hairy Geek
+  price: 25
+
 - name: Ankylosaurus skull
   photo: /assets/photos/display/ankylosaurus-skull.jpg
   alt: An armoured Ankylosaurus skull on a black stand, printed in blue and red silk
@@ -7,12 +14,26 @@
   credit: Printed under licence from The Hairy Geek
   price: 25
 
+- name: Deinonychus skull
+  photo: /assets/photos/display/deinonychus-skull.jpg
+  alt: A Deinonychus skull on a black stand, printed in sparkly Galaxy Peacock Blue PLA
+  description: "A Deinonychus skull in sparkly Galaxy Peacock Blue. The name means 'terrible claw', but look at that lovely smile."
+  credit: Printed under licence from The Hairy Geek
+  price: 30
+
 - name: Dilophosaurus skull
   photo: /assets/photos/display/dilophosaurus-skull.jpg
   alt: A Dilophosaurus skull with two head crests, printed in black and purple silk
   description: "A Dilophosaurus skull in black and purple silk, crests and all. Frill-ed to meet you."
   credit: Printed under licence from The Hairy Geek
   price: 30
+
+- name: Oviraptor skull
+  photo: /assets/photos/display/oviraptor-skull.jpg
+  alt: A tall-crested Oviraptor skull on a black stand, printed in blue and green silk
+  description: "An Oviraptor skull in blue and green silk. The name means 'egg thief', but it was framed. They were its own eggs."
+  credit: Printed under licence from The Hairy Geek
+  price: 20
 
 - name: Parasaurolophus skull
   photo: /assets/photos/display/parasaurolophus-skull.jpg
