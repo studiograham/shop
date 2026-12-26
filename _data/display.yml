@@ -32,7 +32,6 @@
   photo: /assets/photos/display/nigersaurus-skull.jpg
   alt: A Nigersaurus skull with a wide, flat snout on a black stand, printed in sparkly Galaxy Black PLA
   description: "A Nigersaurus skull in sparkly Galaxy Black. Hundreds of teeth across that wide snout made it nature's first vacuum cleaner."
-  credit: CREDIT-TBD
   price: PRICE-TBD
 
 - name: Oviraptor skull
@@ -67,7 +66,6 @@
   photo: /assets/photos/display/pteranodon-skull.jpg
   alt: A Pteranodon skull with a long crest and beak on a black stand, printed in red and blue silk
   description: "A Pteranodon skull in red and blue silk. Technically not a dinosaur, but nobody's had the heart to tell it."
-  credit: CREDIT-TBD
   price: PRICE-TBD
 
 - name: Smilodon skull
@@ -81,7 +79,6 @@
   photo: /assets/photos/display/stygimoloch-skull.jpg
   alt: A spiky, dome-headed Stygimoloch skull on a black stand, printed in blue and green silk
   description: "A Stygimoloch skull in blue and green silk. Named after a demon from the underworld, but mostly just very hard-headed."
-  credit: CREDIT-TBD
   price: PRICE-TBD
 
 - name: Styracosaurus skull
