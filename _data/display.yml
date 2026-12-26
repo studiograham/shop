@@ -28,6 +28,12 @@
   credit: Printed under licence from The Hairy Geek
   price: 30
 
+- name: Nigersaurus skull
+  photo: /assets/photos/display/nigersaurus-skull.jpg
+  alt: A Nigersaurus skull with a wide, flat snout on a black stand, printed in sparkly Galaxy Black PLA
+  description: "A Nigersaurus skull in sparkly Galaxy Black. Hundreds of teeth across that wide snout made it nature's first vacuum cleaner."
+  price: 20
+
 - name: Oviraptor skull
   photo: /assets/photos/display/oviraptor-skull.jpg
   alt: A tall-crested Oviraptor skull on a black stand, printed in blue and green silk
@@ -55,6 +61,12 @@
   description: "A Psittacosaurus skull in purple and black silk. The roll ran out halfway, so it finishes in purple, black and blue, and this colour mix is a one-off. Polly wants a fossil."
   credit: Printed under licence from The Hairy Geek
   price: 25
+
+- name: Pteranodon skull
+  photo: /assets/photos/display/pteranodon-skull.jpg
+  alt: A Pteranodon skull with a long crest and beak on a black stand, printed in red and blue silk
+  description: "A Pteranodon skull in red and blue silk. Technically not a dinosaur, but nobody's had the heart to tell it."
+  price: 10
 
 - name: Smilodon skull
   photo: /assets/photos/display/smilodon-skull.jpg
