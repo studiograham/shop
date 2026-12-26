@@ -1,6 +1,6 @@
 # Little Layers by Murphy
 
-Murphy's 3D print shop at https://shop.studiograham.net.
+Murphy's 3D print shop at https://littlelayers.studiograham.net.
 A Jekyll site, so GitHub Pages rebuilds it automatically when anything changes.
 
 ## Opening the shop
@@ -28,4 +28,4 @@ The top of that file explains each field. The three items marked `sample: true` 
 - `assets/css/shop.css`: the look (colours at the top)
 - `assets/fonts/`: Fredoka and Nunito, both SIL Open Font Licence
 - `_config_preview.yml`: only for previewing with the sample items switched on
-- `CNAME`: tells GitHub Pages the shop lives at shop.studiograham.net
+- `CNAME`: tells GitHub Pages the shop lives at littlelayers.studiograham.net
